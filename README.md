@@ -1,4 +1,5 @@
 # 🚀 Webhook Tester MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/alimo7amed93/webhook-tester-mcp)](https://archestra.ai/mcp-catalog/alimo7amed93__webhook-tester-mcp)
 
 A powerful and modular FastMCP server for interacting with webhook-test.com, designed to automate and manage Webhook tokens (URLs), inspect incoming requests, and perform analytics — all without writing custom API integrations.
 
